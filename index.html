@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ягодное варенье — малина и ежевика в банках 0,5 л</title>
+<style>
+  :root {
+    --raspberry: #c2185b;
+    --raspberry-dark: #880e4f;
+    --blackberry: #4a148c;
+    --cream: #fff8f0;
+    --text: #3e2723;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--raspberry-dark), var(--raspberry));
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.4em;
+    margin-bottom: 16px;
+  }
+  header p {
+    font-size: 1.2em;
+    max-width: 640px;
+    margin: 0 auto 28px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border-radius: 30px;
+    font-size: 1.05em;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,0.25); }
+  .btn-main { background: #ffd54f; color: #5d2a00; }
+  section { max-width: 960px; margin: 0 auto; padding: 60px 20px; }
+  section h2 {
+    text-align: center;
+    font-size: 1.9em;
+    color: var(--raspberry-dark);
+    margin-bottom: 36px;
+  }
+  .products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    justify-content: center;
+  }
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    padding: 32px;
+    width: 280px;
+    text-align: center;
+  }
+  .card .emoji { font-size: 3.2em; }
+  .card h3 { margin: 14px 0 8px; font-size: 1.3em; }
+  .card .price {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: var(--raspberry);
+    margin: 10px 0;
+  }
+  .card .volume { color: #7a6a62; margin-bottom: 18px; }
+  .card .btn { background: var(--raspberry); color: #fff; }
+  .card.blackberry .price, .card.blackberry .btn { background: var(--blackberry); }
+  .delivery {
+    background: #fce4ec;
+    border-radius: 16px;
+    padding: 40px 32px;
+    text-align: center;
+  }
+  .delivery h2 { margin-bottom: 16px; }
+  .delivery p { font-size: 1.15em; max-width: 640px; margin: 0 auto 24px; }
+  footer {
+    text-align: center;
+    padding: 32px 20px;
+    background: var(--raspberry-dark);
+    color: #fff;
+    font-size: 0.95em;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.7em; }
+    .card { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Варенье из малины и ежевики — как у бабушки</h1>
+  <p>Цельные ягоды, сахар и немного любви. Собрано и сварено небольшими партиями.</p>
+  <a class="btn btn-main" href="#products">Выбрать варенье</a>
+</header>
+
+<section id="products">
+  <h2>Наше варенье</h2>
+  <div class="products">
+    <div class="card">
+      <div class="emoji">🍓</div>
+      <h3>Малиновое варенье</h3>
+      <p>Ароматная малина в густом сиропе. Идеально к чаю и блинам.</p>
+      <div class="price">275 ₽</div>
+      <div class="volume">Банка 0,5 л</div>
+      <a class="btn" href="https://www.ozon.ru">Заказать на Ozon</a>
+    </div>
+    <div class="card blackberry">
+      <div class="emoji">🫐</div>
+      <h3>Ежевичное варенье</h3>
+      <p>Насыщенный вкус и лёгкая кислинка. Любимый десерт детей и взрослых.</p>
+      <div class="price">275 ₽</div>
+      <div class="volume">Банка 0,5 л</div>
+      <a class="btn" href="https://www.ozon.ru">Заказать на Ozon</a>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <h2>Доставка</h2>
+  <div class="delivery">
+    <p>🚚 <strong>Отправляем доставкой Ozon</strong> — быстро, надёжно и с гарантией целостности банок. Закажите прямо сейчас, и варенье уже скоро окажется на вашей кухне!</p>
+    <a class="btn btn-main" href="https://www.ozon.ru">Перейти к заказу</a>
+  </div>
+</section>
+
+<footer>
+  Варенье из малины и ежевики &copy; 2026 &middot; Банки по 0,5 л &middot; Доставка Ozon
+</footer>
+
+</body>
+</html>
